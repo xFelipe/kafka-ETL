@@ -21,3 +21,7 @@ protocolo de comunicação, estratégia de deploy.
 
 Escolha de biblioteca de formatação, nome de variável, estrutura de pasta interna. Isso é padrão
 de código e mora no [`CLAUDE.md`](../../CLAUDE.md).
+
+
+## Diagrama feito manualmente
+ - https://drive.google.com/file/d/1GNCZloeEbftE5DkBbpCfFwsFF7n-csUV/view?usp=sharing

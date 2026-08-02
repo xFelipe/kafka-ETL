@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(uv --version)",
+      "Bash(curl -s -m 10 -o /dev/null -w \"%{http_code}\\\\n\" https://brapi.dev/api/quote/PETR4)",
+      "Bash(curl -s -m 10 \"https://brapi.dev/api/quote/PETR4?range=1d&interval=1m\")",
+      "Bash(curl -s -m 15 \"https://brapi.dev/api/quote/PETR4?range=1d&interval=1m\")",
+      "Bash(python3 -m json.tool)",
+      "Bash(curl -s -m 15 \"https://brapi.dev/api/quote/PETR4?range=5d&interval=1m\")",
+      "Bash(python3 -c \"import json,sys; d=json.load\\(sys.stdin\\); r=d['results'][0]; print\\('len historicalDataPrice:', len\\(r.get\\('historicalDataPrice',[]\\)\\)\\); print\\(json.dumps\\(r.get\\('historicalDataPrice',[]\\)[:3], indent=2\\)\\); print\\('keys:', list\\(r.keys\\(\\)\\)\\)\")",
+      "Bash(python3 -c ' *)",
+      "Bash(mkdir -p /tmp/claude-1000/-home-felipe-projetos-br-economia-etl/5e500c3d-082c-40dc-a0d7-aac6cfca6e59/scratchpad/spike001)",
+      "Bash(uv init *)",
+      "Bash(uv add *)",
+      "Bash(uv run *)",
+      "Bash(echo \"exit code: $?\")",
+      "Bash(curl -s -D - -o /dev/null -m 10 \"https://brapi.dev/api/quote/PETR4\")",
+      "Bash(curl -s -m 10 \"https://brapi.dev/api/quote/PETR4X?range=1d&interval=1m\")",
+      "Bash(curl -s -m 10 \"https://brapi.dev/api/quote/list?search=VALE\")",
+      "Bash(curl -s -m 10 \"https://brapi.dev/\")",
+      "Bash(curl -s -m 10 -o /dev/null -w \"%{http_code}\\\\n\" \"https://brapi.dev/docs\")",
+      "Bash(curl -s -m 10 -o /dev/null -w \"%{http_code}\\\\n\" \"https://brapi.dev/pricing\")",
+      "Bash(curl -s -m 10 \"https://brapi.dev/api/quote/PETR4,VALE3,ITUB4\")"
+    ]
+  }
+}

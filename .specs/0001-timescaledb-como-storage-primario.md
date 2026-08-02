@@ -14,8 +14,7 @@ otimização. Isso está longe de qualquer limite técnico do PostgreSQL — o d
 manutenção e política de retenção, não capacidade.
 
 Restrição relevante: já tenho domínio de SQL e PostgreSQL. A curva de aprendizado disponível
-neste projeto deve ser gasta em Kubernetes e modelagem de séries temporais, não em aprender um
-motor de storage novo do zero.
+neste projeto deve ser gasta em Kubernetes e modelagem de séries temporais, não em aprender um motor de storage novo do zero.
 
 ## Decisão
 
